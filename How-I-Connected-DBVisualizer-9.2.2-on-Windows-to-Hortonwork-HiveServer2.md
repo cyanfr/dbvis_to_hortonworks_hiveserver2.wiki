@@ -9,6 +9,8 @@ With the assistance of your Hadoop/HiveServer2 administrators, you should be abl
 Hadoop: /usr/lib/hadoop/lib
 Hive: /usr/lib/hive/lib
 
+NOTE: For HDP 2.2 there are some simpler instructions (which call out only needing 5 jar files) at https://streever.atlassian.net/wiki/x/DABD.
+
 Additionally, you may need to obtain some of the .jars from the Hive install files.
 These can be downloaded here:
 https://hive.apache.org/downloads.html
