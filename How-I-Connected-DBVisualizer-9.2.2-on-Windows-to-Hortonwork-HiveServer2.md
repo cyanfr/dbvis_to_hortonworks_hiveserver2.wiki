@@ -4,6 +4,9 @@ It may work with other versions of DBVis.  Other versions of Hive or other relea
 
 This is how I got DBVisualizer on Windows working with Hortonworks HiveServer2.  It works for me.  Your results may vary.
 
+### About jar Files
+The jars needed will be very particular to your environment.  So jar files obtained from standard Apache Hadoop install may not work for you.  The best place ultimately to get the jar files you need is from your actual environment.
+
 ### Where To Get jar Files
 With the assistance of your Hadoop/HiveServer2 administrators, you should be able to obtain the necessary .jar files from these locations on the server:
 Hadoop: /usr/lib/hadoop/lib
