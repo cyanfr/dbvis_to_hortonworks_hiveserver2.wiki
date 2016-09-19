@@ -4,11 +4,11 @@ It may work with other versions of DBVis.  Other versions of Hive or other relea
 
 This is how I got DBVisualizer on Windows working with Hortonworks HiveServer2.  It works for me.  Your results may vary.
 
-### About jar Files
-The jars needed will be very particular to your environment.  So jar files obtained from standard Apache Hadoop install may not work for you.  The best place ultimately to get the jar files you need is from your actual environment.
+### It's All About getting the right jar Files ##
+OK not ALL about the jars, but many of the problems you might encounter will be because of not having the right jar files.  **The very best place to get the proper jars for the environment you are trying to connect to is...the environment you are trying to connect to.**  The jars needed will be very particular to your environment.  So jar files obtained from standard Apache Hadoop install may not work for you.  The best place ultimately to get the jar files you need is from your actual environment.
 
-### Where To Get jar Files
-With the assistance of your Hadoop/HiveServer2 administrators, you should be able to obtain the necessary .jar files from these locations on the server:
+### Some Suggestions On Where To Get jar Files
+With the assistance of your Hadoop/HiveServer2 administrators, you should be able to obtain the necessary .jar files from locations on your hadoop servers/environment like:
 Hadoop: /usr/lib/hadoop/lib
 Hive: /usr/lib/hive/lib
 
@@ -23,13 +23,15 @@ e.g. http://mirror.nexcess.net/apache/hive/hive-0.14.0/?_sm_au_=iVVDWD5bRtr7qQ45
 The important part is to make sure you match your HiveServer version.
 Extract the files and navigate into this dir:
 ~\apache-hive-0.14.0-bin\lib
-You should be able to find any missing .jars here. 
+You should be able to find any missing .jars here.
+
+In any case getting the right jars may involve some trial and error. 
 
 ### .jars Needed
 Place the needed .jars in a directory of your choice.  In this case we will use:
 C:\Users\<user>\Documents\hive2_jars
 
-List of needed .jars:
+Possible jars needed (your system may need these, or others, or not as many):
 * commons-codec-1.4.jar
 * commons-collections-3.2.1.jar
 * commons-configuration-1.6.jar
